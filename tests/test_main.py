@@ -1,3 +1,4 @@
+
 from fastapi.testclient import TestClient
 from app.main import app
 
@@ -29,8 +30,20 @@ def test_create_card():
 
 
 def test_check_answer():
+    create_response = client.post(
+        "/cards",
+        json={
+            "question": "Столица Франции?",
+            "answer": "Париж"
+        }
+    )
+
+    assert create_response.status_code == 200
+
+    card_id = create_response.json()["id"]
+
     response = client.post(
-        "/cards/1/check",
+        f"/cards/{card_id}/check",
         json={"answer": "Париж"}
     )
 
