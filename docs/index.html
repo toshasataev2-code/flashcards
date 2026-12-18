@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlashCards — Документация</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f3f5fa;
+            color: #263248;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #3448c5;
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 24px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #3448c5;
+        }
+
+        code {
+            background: #eef0fa;
+            padding: 3px 6px;
+            border-radius: 4px;
+        }
+
+        a {
+            color: #3448c5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #687386;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>FlashCards</h1>
+    <p>REST API для создания и изучения карточек запоминания</p>
+</header>
+
+<main>
+    <section>
+        <h2>О проекте</h2>
+        <p>
+            FlashCards — серверное приложение для создания,
+            хранения и проверки учебных карточек.
+            Пользователь может добавлять вопросы и ответы,
+            просматривать карточки, изменять и удалять их,
+            а также проверять свои знания.
+        </p>
+    </section>
+
+    <section>
+        <h2>Возможности API</h2>
+        <ul>
+            <li>Просмотр всех карточек.</li>
+            <li>Создание новых карточек.</li>
+            <li>Получение карточки по ID.</li>
+            <li>Редактирование карточек.</li>
+            <li>Удаление карточек.</li>
+            <li>Проверка правильности ответа.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Технологии</h2>
+        <ul>
+            <li>Python 3.12</li>
+            <li>FastAPI — серверная часть.</li>
+            <li>SQLite — база данных.</li>
+            <li>SQLAlchemy — работа с базой данных.</li>
+            <li>Pytest — автоматическое тестирование.</li>
+            <li>Docker — контейнеризация.</li>
+            <li>GitHub Actions — автоматизация CI/CD.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Тестирование</h2>
+        <p>
+            Проект содержит автоматические тесты,
+            проверяющие доступность API, получение и создание
+            карточек, а также проверку правильности ответа.
+        </p>
+        <p>Тесты запускаются командой:</p>
+        <code>python -m pytest -v</code>
+    </section>
+
+    <section>
+        <h2>Документация API</h2>
+        <p>
+            Для просмотра доступных API-методов используется
+            Swagger UI по адресу:
+        </p>
+        <code>/docs</code>
+        <p>
+            Для локального запуска откройте
+            <a href="http://127.0.0.1:8000/docs">Swagger UI</a>.
+        </p>
+    </section>
+
+    <section>
+        <h2>Docker</h2>
+        <p>Сборка Docker-образа:</p>
+        <code>docker build -t flashcards-api .</code>
+        <p>Запуск контейнера:</p>
+        <code>docker run -p 8000:8000 flashcards-api</code>
+    </section>
+</main>
+
+<footer>
+    FlashCards API — учебный проект, лабораторная работа №6
+</footer>
+
+</body>
+</html>
